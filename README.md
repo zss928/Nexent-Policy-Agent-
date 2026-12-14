@@ -16,7 +16,7 @@
 
 | 赛题要求 | 本项目实现 |
 |---|---|
-| 多模态/多文档数据资产统一认知 | 构建 78 份涉农政策文档知识库，使用 `BAAI/bge-m3` 向量化，共 742 个分块 |
+| 多模态/多文档数据资产统一认知 | 构建 107 份涉农政策文档知识库，使用 `BAAI/bge-m3` 向量化，共 1116 个分块 |
 | 低资源场景本体半自动构建与动态更新 | MCP 工具 `extract_ontology` 自动抽取三元组并增量写入 `triples.json` |
 | 深度集成 MCP 协议与 Skills 编排 | MCP 服务 `nongzhengce-tools` 提供 `check_conflict`、`extract_ontology`；Skill `compliance-checker` 负责编排 |
 | 跨文档多跳推理、决策链路可溯源 | 结论逐条标注（来源：文件名），检索不足时明确拒答，不编造 |
